@@ -1,0 +1,274 @@
+/* ---------- Genel ayarlar ---------- */
+:root {
+  --koyu: #4b2e1e;
+  --orta: #8b5a3c;
+  --acik: #fdf6ec;
+  --vurgu: #c8793a;
+  --beyaz: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--acik);
+  color: var(--koyu);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+main section {
+  padding: 30px 0;
+}
+
+h1, h2, h3 {
+  margin-bottom: 12px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+a {
+  color: var(--koyu);
+}
+
+/* ---------- Üst menü ---------- */
+header {
+  background-color: var(--koyu);
+  padding: 14px 0;
+}
+
+.header-ic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  color: var(--beyaz);
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+}
+
+.menu a {
+  color: var(--beyaz);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.menu a:hover,
+.menu a.aktif {
+  background-color: var(--vurgu);
+}
+
+/* ---------- Ana sayfa üst bölüm ---------- */
+.hero {
+  background-color: var(--orta);
+  color: var(--beyaz);
+  text-align: center;
+  padding: 60px 0;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+}
+
+/* ---------- Butonlar ---------- */
+.buton {
+  display: inline-block;
+  background-color: var(--vurgu);
+  color: var(--beyaz);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.buton:hover {
+  background-color: var(--koyu);
+}
+
+/* ---------- Arama ve filtre ---------- */
+.kontroller {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+#arama {
+  flex: 1 1 220px;
+  padding: 10px;
+  border: 2px solid var(--orta);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.filtreler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtre-buton {
+  background-color: var(--beyaz);
+  color: var(--koyu);
+  border: 2px solid var(--orta);
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.filtre-buton:hover,
+.aktif-filtre {
+  background-color: var(--koyu);
+  color: var(--beyaz);
+}
+
+/* ---------- Kartlar (Grid) ---------- */
+.kart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.kart {
+  background-color: var(--beyaz);
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.kart-emoji {
+  font-size: 2.6rem;
+  margin-bottom: 8px;
+}
+
+.fiyat {
+  font-weight: bold;
+  color: var(--vurgu);
+}
+
+#sonuc-mesaji {
+  font-weight: bold;
+}
+
+/* ---------- Hakkımızda ---------- */
+.saatler {
+  list-style: none;
+  background-color: var(--beyaz);
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.saatler li {
+  padding: 4px 0;
+}
+
+/* ---------- Form ---------- */
+form {
+  max-width: 520px;
+  background-color: var(--beyaz);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-grup {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid var(--orta);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.hata {
+  display: block;
+  color: #b00020;
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}
+
+.basarili {
+  color: #1b6e2e;
+  font-weight: bold;
+}
+
+/* ---------- Alt bilgi ---------- */
+footer {
+  background-color: var(--koyu);
+  color: var(--beyaz);
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 30px;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .kart-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Telefon ---------- */
+@media (max-width: 600px) {
+  .kart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-ic {
+    flex-direction: column;
+  }
+
+  .menu {
+    gap: 8px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}
+/* ---------- Görsel ---------- */
+.sayfa-gorsel {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 12px 0;
+}

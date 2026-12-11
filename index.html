@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kahve Durağı | Ana Sayfa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-ic">
+      <a href="index.html" class="logo">☕ Kahve Durağı</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Kahve Durağı'na Hoş Geldiniz</h1>
+        <p>Taze çekirdekler, ev yapımı tatlılar ve sıcak bir ortam.</p>
+        <a href="#menu-bolumu" class="buton">Menüyü Gör</a>
+      </div>
+    </section>
+
+    <section class="container" id="menu-bolumu">
+      <h2>Menümüz</h2>
+
+      <div class="kontroller">
+        <input type="text" id="arama" placeholder="Menüde ara (örn. latte)">
+        <div class="filtreler">
+          <button class="filtre-buton aktif-filtre" data-kategori="hepsi">Hepsi</button>
+          <button class="filtre-buton" data-kategori="kahve">Kahveler</button>
+          <button class="filtre-buton" data-kategori="tatli">Tatlılar</button>
+          <button class="filtre-buton" data-kategori="icecek">Soğuk İçecekler</button>
+        </div>
+      </div>
+
+      <p id="sonuc-mesaji"></p>
+      <div id="urun-listesi" class="kart-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Kahve Durağı | Web Programlama Dersi Final Projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
